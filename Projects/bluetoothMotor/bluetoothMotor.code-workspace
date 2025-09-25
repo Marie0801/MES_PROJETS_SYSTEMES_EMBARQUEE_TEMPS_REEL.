@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "testbluetooth",
+			"path": "../testbluetooth"
+		}
+	],
+	"settings": {}
+}
